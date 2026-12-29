@@ -17,9 +17,7 @@
 📫 How to reach me: contact@lytwest.live <br/>
 🦆 Discord Account: `lytwest#0017 / @lytwest <br/>
 </h3>
-<div align="center">
-    <a href="https://lytwest.live" title="Discord Profile"><img src="https://lanyard.cnrad.dev/api/569252632108072984"></a>
-</div>
+
 <br/>
 <br/>
 <br/>

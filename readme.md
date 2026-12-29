@@ -1,4 +1,4 @@
-![image](https://media.discordapp.net/attachments/864201025047887932/1263895872023035985/Baslksz-13.png) 
+
 <div align="center">
   <h1>👾 Lytwest</h1>
 
